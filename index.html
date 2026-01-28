@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .results-1 {
+        display: flex;
+        justify-content: space-between;
+        width: auto;
+        width: 65%;
+        gap: 10px;
+        background-color: darkturquoise;
+        padding: 5px;
+        border-radius: 50px;
+        text-decoration: line-through;
+      }
+      .done {
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+  <body
+    style="
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    "
+  >
+    <div
+      class="container"
+      style="
+        width: 500px;
+        height: 500px;
+        background-color: darkviolet;
+        border-radius: 20px;
+        border-color: yellow;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      "
+    >
+      <div>
+        <input
+          class="input"
+          type="text"
+          placeholder="Type something"
+          style="
+            width: 170px;
+            height: 30px;
+            border-radius: 5px;
+            border-color: darkturquoise;
+          "
+        />
+        <button
+          class="add"
+          style="width: 60px; height: 35px; background-color: darkturquoise"
+        >
+          Add
+        </button>
+        <button
+          class="click"
+          style="width: 80px; height: 35px; background-color: darkturquoise"
+        >
+          Click
+        </button>
+      </div>
+      <div class="results"></div>
+
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
